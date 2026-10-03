@@ -1,6 +1,7 @@
-package mooc.ui.logic;
+package SRC.Testing.ui.logic;
 
-import mooc.ui.UserInterface;
+import SRC.Testing.ui.UserInterface;
+
 
 public class ApplicationLogic {
     private UserInterface ui;

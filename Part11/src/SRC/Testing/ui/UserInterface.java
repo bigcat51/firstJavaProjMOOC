@@ -1,4 +1,4 @@
-package mooc.ui;
+package SRC.Testing.ui;
 
 public interface UserInterface {
     void update();

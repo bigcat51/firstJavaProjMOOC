@@ -1,4 +1,4 @@
-package mooc.ui;
+package SRC.Testing.ui;
 
 public class TextInterface implements UserInterface{
     @Override
